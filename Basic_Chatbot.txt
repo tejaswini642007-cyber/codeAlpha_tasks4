@@ -1,0 +1,61 @@
+# Professional Rule-Based Chatbot
+
+print("=" * 50)
+print("      WELCOME TO SMART ASSISTANT BOT")
+print("=" * 50)
+
+name = input("Enter your name: ")
+
+print(f"\nHello {name}! I am your AI Assistant.")
+print("Type 'bye' anytime to exit.\n")
+
+while True:
+    user = input("You: ").lower()
+
+    if user == "hello" or user == "hi":
+        print("Bot: Hello! Nice to meet you.")
+
+    elif "how are you" in user:
+        print("Bot: I'm doing great. Thanks for asking!")
+
+    elif "your name" in user:
+        print("Bot: My name is Smart Assistant Bot.")
+
+    elif "course" in user:
+        print("Bot: I can help with Python, AI, ML and programming.")
+
+    elif "python" in user:
+        print("Bot: Python is a high-level programming language used in AI, Web Development, Data Science and Automation.")
+
+    elif "college" in user:
+        print("Bot: College life is a great opportunity to learn and build projects.")
+
+    elif "time" in user:
+        from datetime import datetime
+        current_time = datetime.now().strftime("%H:%M:%S")
+        print("Bot: Current Time is", current_time)
+
+    elif "date" in user:
+        from datetime import date
+        today = date.today()
+        print("Bot: Today's date is", today)
+
+    elif "help" in user:
+        print("""
+Available Commands:
+1. hello
+2. how are you
+3. your name
+4. python
+5. course
+6. time
+7. date
+8. bye
+        """)
+
+    elif user == "bye":
+        print("Bot: Thank you for chatting. Have a great day!")
+        break
+
+    else:
+        print("Bot: Sorry, I don't understand that. Type 'help' to see available commands.")
